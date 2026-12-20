@@ -36,8 +36,8 @@ body {
 
 .magnifying-glass {
     position: absolute;
-    top: 0;
-    left: 0;
+    top: 0px;
+    left: 0px;
     width: 100px;
     height: 100px;
     background: rgba(173, 216, 230, 0.35);
@@ -69,6 +69,11 @@ body {
     background-size: 35px;
     background-repeat: no-repeat;
     background-position: center;
+    transition: background-size 0.3s;
+}
+
+.object.big {
+    background-size: 80px;
 }
 
 #pfp {
@@ -83,7 +88,7 @@ body {
 
 #socials {
     top: 200px;
-    left: 375px;
+    left: 370px;
 }
 
 #map {
