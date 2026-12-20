@@ -1,5 +1,6 @@
 const glass = document.querySelector(".magnifying-glass");
-const candies = document.querySelectorAll(".object");
+const usbs = document.querySelectorAll(".object");
+const stage = document.querySelector(".stage");
 
 let x = 0;
 let y = 0;
@@ -29,14 +30,15 @@ document.onkeydown = function (event) {
     glass.style.left = x + "px";
     glass.style.top = y + "px";
 
-    console.log(x, y)
+    stage.className = "stage";
 
-    for (const candy of candies) {
-        if (x === candy.offsetLeft - 10 && y === candy.offsetTop - 10) {
-            candy.classList.add("big");
+    for (const usb of usbs) {
+        if (x === usb.offsetLeft - 10 && y === usb.offsetTop - 10) {
+            usb.classList.add("big");
+            stage.classList.add("open-" + usb.id);
         }
         else {
-            candy.classList.remove("big");
+            usb.classList.remove("big");
         }
     }
 };

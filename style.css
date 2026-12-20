@@ -76,6 +76,11 @@ body {
     background-size: 80px;
 }
 
+.stage,
+.drawer {
+    transition: transform 0.6s;
+}
+
 #pfp {
     top: 40px;
     left: 40px;
@@ -99,4 +104,94 @@ body {
 #photo {
     top: 400px;
     left: 650px;
+}
+
+#pfp-drawer {
+    top: 8px;
+    left: 50%;
+    width: 460px;
+    height: 180px;
+    margin-left: -230px;
+}
+
+.stage.open-pfp {
+    transform: translateY(100px);
+    transition: transform 0.6s 0.4s;
+}
+
+.stage.open-pfp #pfp-drawer {
+    transform: translateY(-100%);
+    transition: transform 0.6s 0.4s;
+}
+
+#skills-drawer {
+    bottom: 8px;
+    left: 50%;
+    width: 460px;
+    height: 180px;
+    margin-left: -230px;
+}
+
+.stage.open-skills {
+    transform: translateY(-100px);
+    transition: transform 0.6s 0.4s;
+}
+
+.stage.open-skills #skills-drawer {
+    transform: translateY(100%);
+    transition: transform 0.6s 0.4s;
+}
+
+#socials-drawer {
+    top: 50%;
+    left: 50%;
+    margin: -150px 0 0 -210px;
+    width: 420px;
+    height: 300px;
+}
+
+.stage.open-socials {
+    transform: translateY(100px);
+    transition: transform 0.6s 0.4s;
+}
+
+.stage.open-socials #socials-drawer {
+    transform: translateY(-100%);
+    transition: transform 0.6s 0.4s;
+}
+
+#map-drawer {
+    top: 50%;
+    left: 8px;
+    width: 320px;
+    height: 300px;
+    margin-top: -150px;
+}
+
+.stage.open-map {
+    transform: translateX(150px);
+    transition: transform 0.6s 0.4s;
+}
+
+.stage.open-map #map-drawer {
+    transform: translateX(-100%);
+    transition: transform 0.6s 0.4s;
+}
+
+#photo-drawer {
+    top: 50%;
+    right: 8px;
+    width: 320px;
+    height: 300px;
+    margin-top: -150px;
+}
+
+.stage.open-photo {
+    transform: translateX(-150px);
+    transition: transform 0.6s 0.4s;
+}
+
+.stage.open-photo #photo-drawer {
+    transform: translateX(100%);
+    transition: transform 0.6s 0.4s;
 }
